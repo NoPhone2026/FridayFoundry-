@@ -32,11 +32,6 @@ const FACE: Record<string, { name: string; title: string }> = {
     name: `${NAME} top-[8.7%] left-[13.9%]`,
     title: `${TITLE} bottom-[11.1%] left-[49.9%] max-w-[45%]`,
   },
-  // frame C: name and title in the open band above the photo
-  eddy: {
-    name: `${NAME_BOX} top-[18.5%] left-[5.4%] text-[9.4cqw]`, // long surname
-    title: `${TITLE} top-[31.2%] left-[33.2%] max-w-[60%]`,
-  },
   // frame A again (same frame as emilio), smaller name for the long surname
   johan: {
     title: `${TITLE} left-[22.1%] top-[17.7%] max-w-[52%]`,

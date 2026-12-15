@@ -108,12 +108,6 @@ const SPEAKERS: Speaker[] = [
     "Emilio is a multiple award-winning Executive Creative Director. Founder of Tranquil creative club and, before that, the rebellious agency HERC. Mexican-Dutch, a connector by nature, working where advertising, brand identity, design and pop culture collide, and co-founder of Plusplusone, which opens doors for underrepresented creatives between 16 and 28.",
   ),
   speaker(
-    "eddy",
-    "Eddy Salfischberger",
-    "Managing Director at Alfred",
-    "Eddy Salfischberger is managing director at Amsterdam based creative agency Alfred, where his main job is making sure the agency is ready today for tomorrow. Since joining in 2016, he has helped Alfred evolve from a predominantly TV-led agency into one that pursues client growth through a broader range of creative ideas and channels.\n\nEddy started his career at Euro RSCG 4D, one of the Netherlands’ first leading digital agencies. His curiosity about technology has stayed with him ever since. Today, he experiments a lot with AI, including a personal advisory board of agents playing the optimist, pessimist, and realist. He believes progress starts with staying curious and being willing to try, fail, ask, and learn.",
-  ),
-  speaker(
     "cindy",
     "Cindy Fleur",
     "Founder and Strategy Director at The Business of Culture",
