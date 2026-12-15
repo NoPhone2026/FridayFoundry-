@@ -119,6 +119,12 @@ const SPEAKERS: Speaker[] = [
     "Founder and Strategy Director at The Business of Culture",
     "Cindy Fleur is a Dutch brand, culture, and business strategist, as well as the Founder and Strategy Director of the strategy studio The Business of Culture. Driven by the belief that perspective shapes outcomes, she helps organizations reframe complex strategic challenges before moving into execution.\n\nIn addition to leading her studio, Cindy is the Co-Founder and Program Director of The Decision Space and contributes as a trendwatcher and author for the Trendrede, an annual independent forecast on societal and cultural shifts. With an academic background in Communication and Information Sciences from Vrije Universiteit Amsterdam, she has advised a diverse portfolio of clients, including the Rijksmuseum, Rituals, Samsung, and the City of Amsterdam, and frequently shares her insights as a speaker at events like What Design Can Do.",
   ),
+  speaker(
+    "johan",
+    "Johan van den Outenaar",
+    "‘Idea-first’ Concept Creative at What Box",
+    "Johan is a Dutch concept creative at What Box creative communication concepts. A generalist who knows just enough of everything to use it all in the mix and keeps his mind open for new ways and media.\n\nTrained as an art director on A-brands at Saatchi, Wunderman and Roorda, he helps brands to narrow down their communication to the very core. Nowadays for both A-brands as well as wannabe brands. Rather than shooting one-hit wonders based on trends, he keeps on digging for a long-lasting distinctive brand characteristic. Different, original and overarching for any needed medium is his strong goal. Full of 20+ years of anecdotes, training and mentoring a new creative generation at four different creative schools is his latest passion.",
+  ),
 ];
 
 export type Venue = {

@@ -37,6 +37,11 @@ const FACE: Record<string, { name: string; title: string }> = {
     name: `${NAME_BOX} top-[18.5%] left-[5.4%] text-[9.4cqw]`, // long surname
     title: `${TITLE} top-[31.2%] left-[33.2%] max-w-[60%]`,
   },
+  // frame A again (same frame as emilio), smaller name for the long surname
+  johan: {
+    title: `${TITLE} left-[22.1%] top-[17.7%] max-w-[52%]`,
+    name: `${NAME_BOX} bottom-[10.9%] left-[7%] text-[7.6cqw]`,
+  },
 };
 // Bios longer than this drop a size so they still fit the card back.
 const LONG_BIO = 800;
